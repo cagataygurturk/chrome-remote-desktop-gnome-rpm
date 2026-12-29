@@ -1,0 +1,4 @@
+# Never commit build output: it contains Google's binaries.
+dist/
+*.rpm
+*.deb

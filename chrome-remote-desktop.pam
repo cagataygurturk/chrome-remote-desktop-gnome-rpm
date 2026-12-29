@@ -1,0 +1,10 @@
+# Fedora version of the Debian file in Google's package. Only the legacy X11
+# mode uses it; the GNOME login-screen mode goes through GDM's own PAM setup.
+auth       include   password-auth
+account    include   password-auth
+password   include   password-auth
+session    required  pam_selinux.so close
+session    required  pam_loginuid.so
+session    required  pam_selinux.so open
+session    include   password-auth
+session    required  pam_env.so
